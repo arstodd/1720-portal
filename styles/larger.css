@@ -20,4 +20,12 @@
     .hamburger {
         display: none;
     }
+
+    /**** Main ****/
+
+    .prt {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+    }
+
 }
