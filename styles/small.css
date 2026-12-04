@@ -1,37 +1,7 @@
-* {
-    box-sizing: border-box;
-}
-
-body{
-     font-family: "Roboto", sans-serif;
-
-}
-
-header{
-    padding: 10px 0 10px 10px;
-    display: grid;
-    grid-template-columns: 24px auto 44px;
-    align-items: end;
-    column-gap: 8px;
-    border-bottom: solid 1px #ddd;
-}
-
-header img {
-    display: block;
-    width: 100%;
-    height: auto;
-    padding-bottom: 5px;
-}
-
-header span
-{
-    color: #232323;
-}
-
-/*** Navigation ***/
+/* Navigation */
 
 nav {
-    background-color:bisque;
+    background-color: bisque;
     display: none;
 }
 
@@ -39,6 +9,10 @@ nav ul {
     margin: 0;
     list-style-type: none;
     padding: 0;
+}
+
+nav li:hover {
+    background-color: beige;
 }
 
 nav a {
@@ -50,10 +24,6 @@ nav a {
     padding: .85rem 10px;
 }
 
-nav a:hover {
-    background-color: beige;
-    color:#232323;
-}
 nav.show {
     display: block;
 }
@@ -61,17 +31,16 @@ nav.show {
 .hamburger {
     background: none;
     border: none;
-    color:#232323;
+    color: #232323;
     cursor: pointer;
     font-size: 2rem;
     font-family: Verdana;
 }
 
 .hamburger::before {
-    content: "\2630"
+    content: "\2630";
 }
 
 .hamburger.show::before {
-    content: "\00d7"
-
+    content: "\00d7";
 }
