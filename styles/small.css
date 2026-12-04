@@ -52,6 +52,7 @@ nav a {
 
 nav a:hover {
     background-color: beige;
+    color:#232323;
 }
 nav.show {
     display: block;
