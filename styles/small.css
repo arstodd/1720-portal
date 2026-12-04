@@ -1,4 +1,4 @@
-*{
+* {
     box-sizing: border-box;
 }
 
@@ -9,10 +9,58 @@ body{
 
 header{
     padding: 10px 0 10px 10px;
+    display: grid;
+    grid-template-columns: 24px auto 44px;
+    align-items: end;
+    column-gap: 8px;
     border-bottom: solid 1px #ddd;
+}
+
+header img {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding-bottom: 5px;
 }
 
 header span
 {
     color: #232323
+}
+
+/*** Navigation ***/
+
+nav {
+    background-color:bisque
+}
+
+nav ul {
+    margin: 0;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    font-size: .8rem;
+    font-weight: 400;
+    color: #232323;
+    text-decoration: none;
+    padding: .85rem 10px;
+}
+
+nav a:hover {
+    background-color: beige;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    color:#232323;
+    cursor: pointer;
+    font-size: 2rem
+}
+
+.hamburger::before {
+    content: "\2630"
 }
