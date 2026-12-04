@@ -31,7 +31,8 @@ header span
 /*** Navigation ***/
 
 nav {
-    background-color:bisque
+    background-color:bisque;
+    display: none;
 }
 
 nav ul {
@@ -52,15 +53,24 @@ nav a {
 nav a:hover {
     background-color: beige;
 }
+nav.show {
+    display: block;
+}
 
 .hamburger {
     background: none;
     border: none;
     color:#232323;
     cursor: pointer;
-    font-size: 2rem
+    font-size: 2rem;
+    font-family: Verdana;
 }
 
 .hamburger::before {
     content: "\2630"
+}
+
+.hamburger.show::before {
+    content: "\00d7"
+
 }
