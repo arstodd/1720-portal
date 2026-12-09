@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tag Along | DWDD1720</title>
+    <title>Alex Stoddard Portal | DWDD1720</title>
 
     <!-- STYLESHEETS-->
      <link rel="stylesheet" href="styles/normalize.css">
@@ -21,7 +21,7 @@
     <meta name="apple-mobile-web-app-title" content="Portal" />
     <link rel="manifest" href="/1720-portal/site.webmanifest" />
 
-    <meta property="og:title" content="Tag Along" />
+    <meta property="og:title" content="Alex Stoddard Portal" />
     <meta property="og:description" content="Welcome to the Portal Page. Here you can find my assignments." />
     <meta property="og:image" content="https://arstodd.github.io/1720-portal/images/moongraph.jpg" />
     <meta property="og:url" content="https://arstodd.github.io/1720-portal/" />
@@ -42,39 +42,64 @@
     
     <nav id="navbar">
         <ul>
-            <li><a href="#"></a>Home Page</a></li>
-            <li class="active"><a href="#"></a>Practice Page</a></li>
-            <li><a href="#"></a>Other Page</a></li></li>
+            <li><a href="about"></a>About Me</a></li>
+            <li><a href="mug"></a>Mug Shot</a></li>
+            <li><a href="assign"></a>Assignments</a></li></li>
         </ul>
     </nav>
 
     <main>
-<h1>Practice Page</h1>
+        <h1 id="about">Portal Page</h1>
+        <div class="prt">
+            <section>
+                <p>
+                    Alex Stoddard is a student of Web Design and Development at Utah Valley University, with a particular interest in user
+                    experience and interactive design. He enjoys creating things in all forms, whether that means developing original
+                    artwork, designing characters, writing fiction, or building model kits. He finds fulfillment in taking an idea and
+                    bringing it to life through creativity, experimentation, and attention to detail.
+                    
+                    His long-term goal is to work in the video game industry, designing icons, menus, interfaces, and other visual elements
+                    that help shape a player's experience. He is especially interested in the intersection of visual design and
+                    functionality, where creativity can be used to make digital experiences both engaging and intuitive. He is also open to
+                    exploring opportunities in other creative fields that align with his interests and skills.
+                    
+                    Beyond design, Alex enjoys connecting with others and contributing to collaborative environments. Some of his strengths
+                    include group coordination, event hosting, public speaking, speaking Japanese, and learning new skills. He values the
+                    opportunity to work with different people, exchange ideas, and approach challenges from new perspectives.
+                    
+                    Whether he is working on a personal creative project or collaborating with a team, Alex enjoys the process of learning,
+                    creating, and continually improving his abilities.
+                </p>
+            </section>
+            <section>
+                <h2 id="mug">Profile</h2>
+                <img src="images/profile-me.jpg" alt="Portrait" width="600" height="400"
+                loading="lazy">
+            </section>
+        </div>
 
-<picture class="hero">
-    <source media="(max-width: 610px)" srcset="images/hero-small.webp">
-    <source media="(max-width: 900px)" srcset="images/hero-medium.webp">
-    <img src="images/hero-large.webp" alt="Kyoto City">
-    <a href="#">Ask to Join</a>
-</picture>
 
-<video controls poster="media/gundam.jpg">
-  <source src="media/Gundam.mp4" type="video/mp4" />
-  <source src="/media/Gundam.webm" type="video/webm" />
-  <track
-    label="English"
-    kind="subtitles"
-    srclang="en"
-    src="media/captions-en.vtt"
-    default />
-  
-  <track
-    label="Español"
-    kind="subtitles"
-    srclang="es"
-    src="media/captions-es.vtt" />
-</video>
-        
+        <div class="cards" id="assign">
+            <section>
+                <h2>Assignment Name</h2>
+                <img src="images/chinariver.jpg" alt="Placeholder" width="600" height="400" loading="lazy">
+                <p>Describe Assignment</p>
+                <a href="#">View the Assignment</a>
+            </section>
+       
+            <section>
+                <h2>Assignment Name</h2>
+                <img src="images/chinariver.jpg" alt="Placeholder" width="600" height="400" loading="lazy">
+                <p>Describe Assignment</p>
+                <a href="#">View the Assignment</a>
+            </section>
+        </div>
+
+
+
+
+    </main>
+
     <footer>
         <section class="social">
             <a href="#" target="_blank"><img src="images/icon-x.svg" alt="X Icon" width="16" height="16"></a>
@@ -83,7 +108,6 @@
             <a href="#" target="_blank"><img src="images/icon-linked.svg" alt="LinkedIn Icon" width="16" height="16"></a>
 
         </section>
-        <p class="year">&copy; <span id="currentyear"></span> &bull; Life Long Learner &bull; DWDD1720</p>
     </footer>
     
 </body>
